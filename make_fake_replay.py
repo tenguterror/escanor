@@ -8,6 +8,7 @@ weather_name = "tengu_lionheart_extra_long_weather_name!"
 weather_name_bytes = weather_name.encode("utf-8")
 weather_length_bytes = len(weather_name_bytes).to_bytes(4, byteorder="little")
 
+fake_replay_path.parent.mkdir(parents=True, exist_ok=True)
 
 with fake_replay_path.open("wb") as fake_replay_file:
     bytes_written = fake_replay_file.write(version_bytes)
